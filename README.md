@@ -2,6 +2,7 @@
 
 **Disciplina:** INE410159 / TRV410001 (20262) — Visão Computacional (UFSC)  
 **Grupo 29:** Pedro Costa Casotti - 22200374  
+[**Hugging Face**](https://huggingface.co/pcasotti/MetricAdapter)
 
 Este trabalho converte a profundidade relativa do Depth Anything V2 em um mapa de
 profundidade com escala em metros, sem calibração manual por imagem. O escopo é
